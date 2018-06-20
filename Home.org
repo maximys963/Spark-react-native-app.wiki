@@ -1,0 +1,11 @@
+* Spark
+This is social oriented cross-platform project 
+** Main idea 
+Fast paced life take away a lot of our energy. It force us to feel weight of routine and as a result we need to rest.
+The best way to overcome the boredom is changing activity. Our app offer you taks from such themes like art, literature, sport, rest. Offer consist of task list. Tasks have strict deadline and time for execution. If you finish your task you will have to publish post with proofs. There are photo of result, ticket, bill or video. After that you publication will appert in global proof review. All users can like or dislike you publication (more information in rules) So the main idea of Spark is force the person to go out of the comfort zone.
+** Technologies
+
+1.  React Native 
+1. Exp
+1. React Navigator
+
